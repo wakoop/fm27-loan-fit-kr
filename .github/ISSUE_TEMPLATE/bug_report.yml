@@ -1,0 +1,80 @@
+name: 임대 주전 경쟁 버그 제보
+description: 주전 판정, 능력(CA) 읽기, 임대 간 선수 탭, 창, 설치 문제를 제보합니다.
+title: "[버그] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        게임을 끈 직후의 `(게임 폴더)\BepInEx\LogOutput.log` 파일을 함께 올려 주세요. 원인을 찾는 데 가장 큰 도움이 됩니다.
+        GitHub는 첨부하는 순간 공개로 올라가므로, 파일과 스크린샷에 이름·폴더 경로가 있으면 먼저 가려 주세요.
+  - type: input
+    id: mod-version
+    attributes:
+      label: 모드 버전
+      description: "예: v0.3.3 (LogOutput.log에서 '준비됨'을 찾으면 그 줄에 적혀 있습니다. 받은 ZIP 이름에도 있습니다)"
+    validations:
+      required: true
+  - type: dropdown
+    id: store
+    attributes:
+      label: 게임 판
+      options:
+        - 윈도우 Steam
+        - 윈도우 PC 게임패스(Xbox 앱)
+        - 맥 Steam
+        - 맥 Epic
+        - 기타
+    validations:
+      required: true
+  - type: input
+    id: game-version
+    attributes:
+      label: FM27 버전
+      description: 게임 메인 메뉴나 설정에 표시되는 버전
+    validations:
+      required: true
+  - type: textarea
+    id: other-mods
+    attributes:
+      label: 함께 쓰는 모드와 스킨
+      description: (게임 폴더)\BepInEx\plugins 폴더 안의 폴더 목록과 쓰는 스킨. 폴더 스크린샷을 올려도 됩니다.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 어디에서 생긴 문제인가요?
+      options:
+        - 능력(CA)을 못 읽음('CA로 견줄 수 없어요')
+        - 주전 판정이 이상함(주전 유력 · 경쟁 · 벤치 위험)
+        - 임대 제의에서 연 판정
+        - 임대 간 선수 탭(약속한 출전 비교)
+        - 창이 안 열림(단축키)
+        - 창 모양(화면 깨짐, 클릭 안 됨)
+        - 설치·설정·업데이트
+        - 게임이 느려지거나 꺼짐
+        - 기타
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: 생긴 일과 기대한 동작
+      description: 지금 감독하는 팀, 판정해 본 상대 팀, 선수 이름, 게임 안 날짜를 같이 적어 주시면 찾기 쉽습니다.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 재현 순서
+      description: 문제가 생기기까지 한 조작을 순서대로 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: 스크린샷과 LogOutput.log
+      description: 문제가 보이는 창의 스크린샷과 LogOutput.log를 이 칸에 끌어다 놓아 주세요.
+    validations:
+      required: false
