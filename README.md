@@ -43,5 +43,7 @@ Football Manager 27에서 **"이 선수를 이 팀에 임대 보내면 주전으
 
 게임을 끄고 `BepInEx\plugins\FM27LoanFit` 폴더를 지웁니다. 글꼴과 기록이 든 `BepInEx\FM27LoanFit` 폴더도 지워도 됩니다.
 
+> ☕ 모드가 마음에 드셨다면 후원해 주세요: [크티](https://ctee.kr/place/motta) · [투네이션](https://toon.at/donate/motta) (후원하지 않아도 모든 기능은 무료입니다)
+
 ---
 게임 값 읽기 코드의 출처와 라이선스, 창 글꼴(페이퍼로지, SIL OFL 1.1)은 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)에 있습니다. Football Manager는 Sports Interactive의 상표이며, 이 모드는 공식 제품이 아닙니다.
